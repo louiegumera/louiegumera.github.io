@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lotus Retail Sales Performance Dashboard | Portfolio</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/project.css">
+  </head>
+
+  <body class="case-page">
+    <header class="site-header" id="siteHeader">
+        <div class="wrap header-inner">
+            <a class="brand" href="#top" aria-label="Louie Gumera — home">
+            <span class="mono" aria-hidden="true">LG</span>
+            <span>Louie&nbsp;Gumera<small>DATA PORTFOLIO</small></span>
+            </a>
+
+            <nav class="nav" id="primaryNav" aria-label="Primary">
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#work">Projects</a></li>
+                <li><a href="../index.html#certifications">Certifications</a></li>
+                <li><a href="../index.html#resume">Resume</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <a class="btn2" href="#contact">
+                Hire me
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+            <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="wrap case-main">
+      <section class="case-intro">
+        <span class="eyebrow">Project case study</span>
+        <h1>Lotus Retail Sales Performance Dashboard</h1>
+        <p>An interactive Power BI dashboard that tracks retail sales performance through key metrics, monthly trends, store comparisons, and customer behavior.</p>
+        <div class="case-tags">
+          <span>Power BI</span>
+          <span>SQL</span>
+          <span>DAX</span>
+        </div>
+      </section>
+
+      <div class="case-gallery">
+        <img src="../img/lotus/lotus.png" alt="Lotus Retail Sales Performance Dashboard" loading="lazy">
+      </div>
+      <div class="case-actions">
+        <a class="btn2" href="https://github.com/louiegumera/Lotus-Retail-Sales-Performance" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>
+      </div>
+      <div class="case-details">
+        <section class="case-card">
+          <h2>Project objective</h2>
+          <p>Analyze retail sales performance, track profitability, and understand customer behavior to support data-driven business decisions.</p>
+        </section>
+
+        <section class="case-card">
+          <h2>Dataset information</h2>
+          <table>
+            <tr>
+              <th scope="row">Source</th>
+              <td><a href="https://www.kaggle.com/datasets/abdelrahmanmahmoud22/lotus-group-retail-star-schema-bi">Kaggle ↗</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Rows</th>
+              <td>≈12,500</td>
+            </tr>
+            <tr>
+              <th scope="row">Columns</th>
+              <td>86</td>
+            </tr>
+            <tr>
+              <th scope="row">Author</th>
+              <td>Abdelrahman Mahmoud</td>
+            </tr>
+          </table>
+        </section>
+
+      </div>
+      <section class="case-card">
+        <h2>Key features</h2>
+        <ul>
+          <li>Cleaned, validated, and transformed sales data using SQL.</li>
+          <li>Created KPI cards for completed revenue, gross profit, gross margin, and orders.</li>
+          <li>Visualized monthly revenue and sales by store.</li>
+          <li>Compared new and returning customers.</li>
+          <li>Added an interactive year slicer.</li>
+        </ul>
+      </section>
+
+      <h2 class="case-heading">Dashboard breakdown</h2>
+      <section class="case-card">
+        <span class="eyebrow">01 / Dashboard component</span>
+        <h3>KPI Cards</h3>
+        <p>KPI cards provide a quick overview of the business&#x27;s overall performance for the selected year. They help viewers understand the results before examining the detailed charts.</p>
+        <img src="../img/lotus/KPI Cards.png" alt="KPI Cards" loading="lazy">
+      </section>
+
+      <section class="case-card">
+        <span class="eyebrow">02 / Dashboard component</span>
+        <h3>Monthly Revenue Trends</h3>
+        <p>Line chart shows how revenue changes from month to month. The horizontal axis represents the months, while the vertical axis represents revenue.</p>
+        <h4>Purpose</h4>
+        <ul>
+          <li>Identifies months with the highest and lowest revenue.</li>
+          <li>Reveals recurring seasonal patterns or changes in sales.</li>
+          <li>Helps management plan inventory, staffing, and promotions.</li>
+        </ul>
+        <img src="../img/lotus/Monthly Revenue Trends.png" alt="Monthly Revenue Trends" loading="lazy">
+      </section>
+
+      <section class="case-card">
+        <span class="eyebrow">03 / Dashboard component</span>
+        <h3>Sales by Store</h3>
+        <p>Compare completed revenue across retail store locations.</p>
+        <h4>Purpose</h4>
+        <ul>
+          <li>Identifies the highest-performing stores.</li>
+          <li>Highlights stores generating relatively low revenue.</li>
+          <li>Helps management compare store performance and identify where further analysis may be needed.</li>
+        </ul>
+        <img src="../img/lotus/Sales by Store.png" alt="Sales by Store" loading="lazy">
+      </section>
+
+      <section class="case-card">
+        <span class="eyebrow">04 / Dashboard component</span>
+        <h3>New and Returning Customer Trends</h3>
+        <p>Multi-series line chart compares the number of newly observed customers with returning customers across months.</p>
+        <h4>Data series</h4>
+        <ul>
+          <li>New Customers: Customers whose first recorded completed purchase occurs during the selected period.</li>
+          <li>Returning Customers: Customers with a completed purchase during the period whose first recorded completed purchase occurred earlier.</li>
+        </ul>
+        <h4>Purpose</h4>
+        <ul>
+          <li>Shows whether the business is attracting new customers.</li>
+          <li>Helps monitor repeat purchasing behavior.</li>
+          <li>Provides insight into customer acquisition and retention patterns.</li>
+        </ul>
+        <img src="../img/lotus/New and Returning Customers.png" alt="New and Returning Customer Trends" loading="lazy">
+      </section>
+
+      <section class="case-card">
+        <span class="eyebrow">05 / Dashboard component</span>
+        <h3>Year Slicer</h3>
+        <p>The Year Slicer allows users to interactively filter the dashboard by year, making it easier to explore annual sales performance, revenue trends, store performance, and customer behavior.</p>
+        <img src="../img/lotus/Year Slicer.png" alt="Year Slicer" loading="lazy">
+      </section>
+
+      <section class="case-card">
+        <h2>Key insights &amp; recommendations</h2>
+        <p>Analysis to be documented after validating the dashboard findings.</p>
+      </section>
+
+      <a class="btn2" href="../index.html#work">← Back to projects</a>
+    </main>
+    <footer class="case-footer">
+      © 2026 Louie Gumera
+    </footer>
+
+    <script src="../js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
